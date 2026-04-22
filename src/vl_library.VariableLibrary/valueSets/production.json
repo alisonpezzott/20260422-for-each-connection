@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/valueSet/1.0.0/schema.json",
+  "name": "production",
+  "variableOverrides": [
+    {
+      "name": "data_source",
+      "value": {
+        "connectionId": "6b09b61f-c939-4d91-8aa9-0d047e472639"
+      }
+    },
+    {
+      "name": "lakehouse",
+      "value": {
+        "itemId": "33d5f7af-9f07-4aee-a000-b56ead37f957",
+        "workspaceId": "443f5d63-7323-4f43-a250-8a3265c72342"
+      }
+    }
+  ]
+}
